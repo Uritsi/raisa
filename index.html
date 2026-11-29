@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#2f211e" />
+    <meta name="description" content="RAISA AI 语言学习平台项目介绍" />
+    <title>RAISA · AI 语言学习平台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="site-header">
+      <button class="brand" type="button" data-go="0" aria-label="返回封面" title="返回封面">RAISA<span class="brand-mark">.</span></button>
+      <div class="header-actions">
+        <a class="report-link" href="assets/AI语言学习平台项目介绍.docx" download>
+          <i data-lucide="file-text" aria-hidden="true"></i>
+          <span data-i18n="reportLink">完整报告</span>
+        </a>
+        <div class="language-switch" role="group" aria-label="语言 / Language">
+          <button type="button" class="language-option is-selected" data-language="zh" aria-pressed="true">中文</button>
+          <button type="button" class="language-option" data-language="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="icon-button fullscreen-button" type="button" id="fullscreen-button" aria-label="全屏展示" title="全屏展示">
+          <i data-lucide="maximize" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <main class="presentation" id="presentation">
+      <section class="slide slide-cover is-active" id="cover" data-section="cover" aria-label="RAISA 封面">
+        <div class="cover-photo" role="img" aria-label="学生们在校园活动中交谈"></div>
+        <div class="cover-shade"></div>
+        <div class="slide-content cover-content">
+          <p class="eyebrow light" data-i18n="coverEyebrow">校内语言学习项目</p>
+          <h1>RAISA<span class="cover-period">.</span></h1>
+          <p class="cover-claim" data-i18n="coverClaim">陪你把语言真正用起来。</p>
+          <p class="cover-detail" data-i18n="coverDetail">从留学生学中文、中国学生学英文开始。</p>
+          <button class="text-link cover-start" type="button" data-go="1">
+            <span data-i18n="coverStart">了解这个项目</span>
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+        <p class="cover-photo-credit">Photo: Unsplash / <span>Vitaly Gariev</span></p>
+      </section>
+
+      <section class="slide slide-light" id="origin" data-section="origin" aria-label="项目从哪里来" inert aria-hidden="true">
+        <div class="slide-content two-column origin-layout">
+          <div class="slide-copy">
+            <p class="eyebrow" data-i18n="originEyebrow">01 / 项目从哪里来</p>
+            <h2 data-i18n="originTitle">学了很久，为什么还是说不出来？</h2>
+            <p class="lead" data-i18n="originLead">从本科开始，常有人问我：你是怎么学会中文和英文的？</p>
+            <p class="support" data-i18n="originBody">后来我帮助过留学生学中文，也帮助过中国学生学英文。我看到一些人投入了时间，却仍难在真实交流中开口。RAISA 从这个问题出发。</p>
+          </div>
+          <figure class="editorial-image image-conversation">
+            <img src="assets/students-talking.jpg" alt="几位学生坐在一起交谈" data-alt-zh="几位学生坐在一起交谈" data-alt-en="Students talking together" />
+            <figcaption data-i18n="originCaption">语言，最终要回到人与人的交流。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide slide-light slide-platform" id="platform" data-section="platform" aria-label="我们想做什么样的平台" inert aria-hidden="true">
+        <div class="slide-content platform-content">
+          <p class="eyebrow" data-i18n="platformEyebrow">02 / 我们想做什么样的平台</p>
+          <h2 data-i18n="platformTitle">先知道为什么学，再决定怎样学。</h2>
+          <p class="lead platform-lead" data-i18n="platformLead">RAISA 希望陪学习者走完整个过程：理解目标、练习表达、看见进步，再调整下一步。</p>
+          <div class="principles" aria-label="三个核心问题">
+            <div class="principle">
+              <span class="principle-number">01</span>
+              <h3 data-i18n="principleOneTitle">想做到什么</h3>
+              <p data-i18n="principleOneBody">用语言完成一件真实的事。</p>
+            </div>
+            <div class="principle">
+              <span class="principle-number">02</span>
+              <h3 data-i18n="principleTwoTitle">为什么重要</h3>
+              <p data-i18n="principleTwoBody">让学习和自己的生活相连。</p>
+            </div>
+            <div class="principle">
+              <span class="principle-number">03</span>
+              <h3 data-i18n="principleThreeTitle">怎样表达</h3>
+              <p data-i18n="principleThreeBody">理解这门语言自己的说法。</p>
+            </div>
+          </div>
+          <p class="platform-note" data-i18n="platformNote">词汇和语法很重要；我们更希望学习者理解语言的底层逻辑，并把知识用在交流中。</p>
+        </div>
+      </section>
+
+      <section class="slide slide-dark slide-journey" id="journey" data-section="journey" aria-label="一个学习者的过程" inert aria-hidden="true">
+        <div class="slide-content journey-content">
+          <p class="eyebrow light" data-i18n="journeyEyebrow">03 / 一个学习者的过程</p>
+          <div class="journey-intro">
+            <h2 data-i18n="journeyTitle">从一句话，走到一次真正的交流。</h2>
+            <p class="journey-goal" data-i18n="journeyGoal">例如：用中文做一次清楚的五分钟自我介绍。</p>
+          </div>
+          <ol class="journey-steps">
+            <li><span>01</span><strong data-i18n="journeyStepOne">定目标</strong><small data-i18n="journeyStepOneDetail">我想说什么</small></li>
+            <li><span>02</span><strong data-i18n="journeyStepTwo">做准备</strong><small data-i18n="journeyStepTwoDetail">学需要的表达</small></li>
+            <li><span>03</span><strong data-i18n="journeyStepThree">开口说</strong><small data-i18n="journeyStepThreeDetail">在交流中尝试</small></li>
+            <li><span>04</span><strong data-i18n="journeyStepFour">回头看</strong><small data-i18n="journeyStepFourDetail">发现进步和困难</small></li>
+            <li><span>05</span><strong data-i18n="journeyStepFive">再往前</strong><small data-i18n="journeyStepFiveDetail">调整下一步</small></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="slide slide-light slide-ai" id="ai-role" data-section="ai" aria-label="AI 承担什么角色" inert aria-hidden="true">
+        <div class="slide-content two-column ai-layout">
+          <div class="slide-copy">
+            <p class="eyebrow" data-i18n="aiEyebrow">04 / AI 承担什么角色</p>
+            <h2 data-i18n="aiTitle">学习者在进步，内容也应该跟着变。</h2>
+            <p class="lead" data-i18n="aiLead">AI 陪学习者练习，帮助他看见哪里进步了、哪里还需要支持。</p>
+            <div class="ai-actions">
+              <p><span class="action-index">01</span><span data-i18n="aiActionOne">理解学习者的目标与起点</span></p>
+              <p><span class="action-index">02</span><span data-i18n="aiActionTwo">根据练习表现找到当前困难</span></p>
+              <p><span class="action-index">03</span><span data-i18n="aiActionThree">一起调整接下来的学习内容</span></p>
+            </div>
+            <p class="support" data-i18n="aiCaveat">这是我们准备验证的方向。学习者始终可以修改目标和建议。</p>
+          </div>
+          <figure class="editorial-image image-study">
+            <img src="assets/students-studying.jpg" alt="学生们在图书馆共同学习" data-alt-zh="学生们在图书馆共同学习" data-alt-en="Students studying together in a library" />
+            <figcaption data-i18n="aiCaption">好的学习方式，会随着人一起变化。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide slide-dark slide-four-weeks" id="four-weeks" data-section="four-weeks" aria-label="团队接下来验证什么" inert aria-hidden="true">
+        <div class="slide-content weeks-content">
+          <p class="eyebrow light" data-i18n="weeksEyebrow">05 / 团队接下来验证什么</p>
+          <div class="weeks-main">
+            <div>
+              <h2 data-i18n="weeksTitle">四周，先让这个想法被真正体验。</h2>
+              <p class="lead" data-i18n="weeksLead">做出核心学习过程的原型，邀请校内中外学生试用，再用他们的反馈改进。</p>
+            </div>
+            <div class="week-count" aria-label="四周"><span>04</span><small data-i18n="weeksUnit">周</small></div>
+          </div>
+          <div class="week-outcomes">
+            <div><span>01</span><strong data-i18n="weeksOutcomeOne">可体验的原型</strong></div>
+            <div><span>02</span><strong data-i18n="weeksOutcomeTwo">真实学习者试用</strong></div>
+            <div><span>03</span><strong data-i18n="weeksOutcomeThree">根据反馈调整</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide-light slide-references" id="references" data-section="references" aria-label="可以参考的现有产品" inert aria-hidden="true">
+        <div class="slide-content references-content">
+          <p class="eyebrow" data-i18n="referencesEyebrow">06 / 可以参考的现有产品</p>
+          <h2 data-i18n="referencesTitle">看看别人怎样帮助学习者。</h2>
+          <p class="lead" data-i18n="referencesLead">借鉴已有产品的做法，也带着自己的问题去体验。</p>
+          <div class="reference-list">
+            <div class="reference-item"><span class="reference-number">01</span><h3>HelloChinese</h3><p data-i18n="referenceOne">看中文入门怎样被拆成容易开始的小步。</p></div>
+            <div class="reference-item"><span class="reference-number">02</span><h3>Speak</h3><p data-i18n="referenceTwo">看 AI 对话怎样帮助学习者开口。</p></div>
+            <div class="reference-item"><span class="reference-number">03</span><h3>ELSA Speak</h3><p data-i18n="referenceThree">看发音练习怎样给出清楚的反馈。</p></div>
+          </div>
+          <p class="reference-note" data-i18n="referencesNote">RAISA 的方法能否真正帮助人，需要由实际试用来回答。</p>
+        </div>
+      </section>
+
+      <section class="slide slide-dark slide-join" id="join" data-section="join" aria-label="一起做 RAISA" inert aria-hidden="true">
+        <div class="slide-content join-content">
+          <p class="eyebrow light" data-i18n="joinEyebrow">一起做 RAISA</p>
+          <h2 data-i18n="joinTitle">让更多人，真正用上想学的语言。</h2>
+          <p class="lead" data-i18n="joinLead">欢迎所有对这个想法感兴趣的同学。我们特别希望认识有技术开发、教育、语言学习或推广经验的伙伴。</p>
+          <p class="join-invite" data-i18n="joinInvite">欢迎会后找我聊聊，我们一起把它做出来。</p>
+          <a class="download-button" href="assets/AI语言学习平台项目介绍.docx" download>
+            <i data-lucide="download" aria-hidden="true"></i>
+            <span data-i18n="downloadReport">下载完整报告（中文 Word）</span>
+          </a>
+        </div>
+        <div class="join-photo" role="img" aria-label="学生们在图书馆一起学习"></div>
+      </section>
+    </main>
+
+    <nav class="chapter-nav" id="chapter-nav" aria-label="章节导航"></nav>
+    <footer class="presentation-footer" id="presentation-footer">
+      <div class="progress-meta"><span id="slide-number">01 / 08</span><span class="progress-divider"></span><span id="slide-name">RAISA</span></div>
+      <div class="presentation-controls">
+        <button class="icon-button direction-button" id="previous-button" type="button" aria-label="上一屏" title="上一屏"><i data-lucide="arrow-left" aria-hidden="true"></i></button>
+        <button class="icon-button direction-button" id="next-button" type="button" aria-label="下一屏" title="下一屏"><i data-lucide="arrow-right" aria-hidden="true"></i></button>
+      </div>
+    </footer>
+
+    <script src="vendor/lucide.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

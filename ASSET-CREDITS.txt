@@ -1,0 +1,13 @@
+Local presentation assets
+
+students-talking.jpg
+Photo by Vitaly Gariev on Unsplash.
+Source: https://unsplash.com/photos/group-of-young-adults-talking-3PXftv5J_gU
+License page: https://unsplash.com/license
+
+students-studying.jpg
+Photo by Vitaly Gariev on Unsplash.
+Source: https://unsplash.com/photos/students-studying-together-at-a-long-table-Dg8WzlOE1as
+License page: https://unsplash.com/license
+
+Icons: Lucide, local bundle in vendor/. See vendor/LUCIDE-LICENSE.txt.
